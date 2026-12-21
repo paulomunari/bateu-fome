@@ -1,0 +1,6 @@
+{
+  "name": "bateu-fome",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test", "idiomas": "node tools/gerar-idiomas.mjs", "frases": "node tools/frases.mjs" }
+}

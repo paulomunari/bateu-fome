@@ -1,0 +1,16 @@
+{
+ "name": "Bateu Fome: cardápio digital com pedido pelo WhatsApp",
+ "short_name": "Bateu Fome",
+ "description": "Crie o cardápio digital da sua loja e receba os pedidos prontos no WhatsApp. Grátis.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#fafafa",
+ "theme_color": "#fafafa",
+ "icons": [
+  {"src": "img/icone-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "img/icone-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "logo.svg", "sizes": "any", "type": "image/svg+xml"}
+ ]
+}
