@@ -542,6 +542,13 @@ svg.bandeira { width: 20px; height: 14px; border-radius: 2px; }
 .tela { height: min(640px, calc(100dvh - 170px)); }
 [data-tema="escuro"] .tela { border-color: #3d3a36; }
 
+/* Botão de tema: sol no claro, lua no escuro */
+#bTema .sol, #bTema .lua { transform-box: view-box; transform-origin: center; transition: transform .5s ease, opacity .5s ease; }
+#bTema .lua { transform: rotate(-90deg) scale(0); opacity: 0; }
+[data-tema="escuro"] #bTema .sol { transform: rotate(90deg) scale(0); opacity: 0; }
+[data-tema="escuro"] #bTema .lua { transform: none; opacity: 1; }
+@media (prefers-reduced-motion: reduce) { #bTema .sol, #bTema .lua { transition: none; } }
+
 /* Tema escuro: partes do painel que tinham cor fixa clara */
 [data-tema="escuro"] .abas { background: #262421; }
 [data-tema="escuro"] .abas [aria-current] { background: #3b3834; color: var(--txt); box-shadow: 0 1px 3px rgba(0,0,0,.5); }
