@@ -54,11 +54,12 @@ if (!LOJA) {
 }
 // Versão dos arquivos. 'beta': busca tudo de novo a cada abertura (nunca fica velho).
 // Na publicação estável, troque por um número (ex.: '1.0') e aumente a cada atualização.
-const VERSAO = '1.0.1';
+const VERSAO = '1.0.2';
 const V = VERSAO === 'beta' ? 'beta-' + Date.now() : VERSAO;
 document.write(`<link rel="stylesheet" href="css/estilo.css?v=${V}">`);
+if (!LOJA) document.write(`<link rel="stylesheet" href="css/ajuda.css?v=${V}">`);
 const mapa = { imports: {} };
-for (const n of ['app', 'campos', 'cardapio', 'config', 'desenhos', 'dom', 'editor', 'fotos', 'google', 'guia', 'horario', 'i18n', 'icones', 'modelos', 'pagina', 'planilha', 'util'])
+for (const n of ['ajuda', 'app', 'campos', 'cardapio', 'config', 'desenhos', 'dom', 'editor', 'fotos', 'google', 'guia', 'horario', 'i18n', 'icones', 'modelos', 'pagina', 'planilha', 'util'])
   mapa.imports[`./js/${n}.js`] = `./js/${n}.js?v=${V}`;
 const im = document.createElement('script'); im.type = 'importmap'; im.textContent = JSON.stringify(mapa); document.currentScript.after(im);
 </script>
@@ -97,7 +98,7 @@ const im = document.createElement('script'); im.type = 'importmap'; im.textConte
     <details><summary>Can I receive payments by Pix?</summary><p>Yes. With your Pix key registered, the customer gets the Pix copy-and-paste code with the order amount and sends the receipt in the same chat. You can also accept card on delivery and cash with change.</p></details>
     <details><summary>Can I change prices and products later?</summary><p>Yes, as many times as you like. The link and QR code stay the same, so the printed poster doesn't need to be replaced.</p></details>
   </section>
-  <p class="nota" data-nosnippet>© 2026 Paulo Munari · <a href="LICENSE.md" target="_blank">PolyForm Internal Use 1.0.0</a> · <a href="termos.html" target="_blank" data-termos>Terms of use and privacy</a> · <a href="https://paulomunari.com.br/">paulomunari.com.br</a> · <a href="mailto:contato@paulomunari.com.br">contato@paulomunari.com.br</a> · <a href="https://www.linkedin.com/in/paulomunari" rel="me">LinkedIn</a> · <a href="https://github.com/paulomunari/bateu-fome/issues">Report a problem</a> · <a href="#" id="abreCookies">cookies</a></p>
+  <p class="nota" data-nosnippet>© 2026 Paulo Munari · <a href="LICENSE.md" target="_blank">PolyForm Internal Use 1.0.0</a> · <a href="termos.html" target="_blank" data-termos>Terms of use and privacy</a> · <a href="https://paulomunari.com.br/">paulomunari.com.br</a> · <a href="mailto:contato@paulomunari.com.br">contato@paulomunari.com.br</a> · <a href="https://www.linkedin.com/in/paulomunari" rel="me">LinkedIn</a> · <a href="https://paulomunari.com.br/relatar/?projeto=bateu-fome&amp;lang=en">Report a problem</a> · <a href="#" id="abreCookies">cookies</a></p>
 </footer>
 <div id="avisoLgpd" hidden data-nosnippet role="region" aria-label="Cookie notice"><p>I use Google Analytics only to know how many people visit and which features are used. No ads.</p><div><button class="bt leve" id="lgpdNao">Decline</button><button class="bt" id="lgpdSim">Accept</button></div></div>
 <div id="sugereIdioma" hidden data-nosnippet translate="no"><span></span><a></a><button aria-label="Close">×</button></div>

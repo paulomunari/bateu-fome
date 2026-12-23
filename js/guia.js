@@ -71,7 +71,7 @@ export function abrirGuia(app) {
       <ol class="passos">${NOMES.map((n, i) => `<li class="${i < g.feito ? 'feito' : ''}" ${i === g.passo ? 'aria-current="step"' : ''}><button data-p="${i}" ${i > g.feito ? 'disabled' : ''} aria-label="Passo ${i + 1}: ${n}">${i < g.feito ? '✓' : i + 1} <span>${n}</span></button></li>`).join('')}</ol>
       <p class="onde">Passo ${g.passo + 1} de ${NOMES.length}: <b>${NOMES[g.passo]}</b></p>
       <section class="passo"></section>
-      <p class="dica">Este guia fica salvo neste navegador: você pode sair e continuar depois.</p></div>`, 'Seu cardápio no celular');
+      <p class="dica" id="onde-dados">${!auto() && g.id ? 'O cliente vê o que está na sua planilha. O que você mudar aqui só vale depois de copiar para ela.' : 'Você pode sair e continuar depois: este guia fica salvo só neste navegador. Se você limpar os dados dele antes de publicar, tudo some.'}</p></div>`, 'Seu cardápio no celular');
     app.querySelector('.passos').onclick = e => { const b = e.target.closest('button'); if (b) ir(Number(b.dataset.p)); };
     ligarBarra();
     const s = app.querySelector('.passo');
@@ -374,7 +374,7 @@ export function abrirGuia(app) {
       const pd = app.querySelector('#pend'); if (pd) pd.hidden = !mudou;
       if (manterAviso && mudou) return;
       r.hidden = false; r.className = mudou ? 'msg' : 'msg ok';
-      r.textContent = mudou ? 'Há mudanças por publicar.' : 'Tudo publicado ✓';
+      r.textContent = mudou ? 'Há mudanças por publicar. Por enquanto, elas estão só neste navegador.' : 'Tudo publicado ✓ Guardado na sua planilha do Google.';
     };
     const s = app.querySelector('.passo');
     ABAS[aba][1](s);

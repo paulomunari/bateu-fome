@@ -72,4 +72,5 @@ if (q.has('l')) {
   }
   leitura.catch(() => {}); // quem trata o erro é o cardápio
   import('./cardapio.js').then(m => m.abrirCardapio(app, id, q.has('teste'), leitura));
-} else import('./pagina.js').then(() => import('./guia.js')).then(m => m.abrirGuia(app)); // o idioma carrega antes do painel
+} else import('./pagina.js') // o idioma carrega antes do painel, e a ajuda antes de o guia gravar o rascunho
+  .then(() => Promise.all([import('./guia.js'), import('./ajuda.js').catch(() => {})])).then(([m]) => m.abrirGuia(app));

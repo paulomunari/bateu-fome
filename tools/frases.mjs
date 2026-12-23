@@ -4,7 +4,7 @@
 // Lê os textos de dentro de strings e templates dos módulos do painel e do index.html.
 import { readFileSync, existsSync } from 'node:fs';
 
-const ARQS = ['js/guia.js', 'js/editor.js', 'js/fotos.js', 'js/google.js', 'js/campos.js', 'js/icones.js', 'index.html'];
+const ARQS = ['js/ajuda.js', 'js/guia.js', 'js/editor.js', 'js/fotos.js', 'js/google.js', 'js/campos.js', 'js/icones.js', 'index.html'];
 const LETRA = /[A-Za-zÀ-ú]{2}/;
 const NUM = /\d+(?:[.,:]\d+)*/g;
 const frases = new Set();

@@ -1,0 +1,12 @@
+/* Ajuda e novidades do painel. O cardápio do cliente não baixa este arquivo. */
+#dlgAjuda { font-size: 15px; }
+#dlgAjuda section { display: grid; gap: 10px; }
+#dlgAjuda section + section { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--borda); }
+#dlgAjuda h3 { font-size: 17px; }
+#dlgAjuda ol { display: grid; gap: 8px; margin: 0; padding-left: 22px; }
+.novidades ul { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.novidades time { display: block; font-size: 13px; color: var(--sub); }
+#dlgAjuda:not(.so-novidades) .fixas, #dlgAjuda.so-novidades section:not(.novidades), #dlgAjuda.so-novidades h3 { display: none; }
+#dlgAjuda.so-novidades section { margin: 6px 0 24px; padding: 0; border: 0; }
+.so-novidades .fixas .bt { flex: 1; }
+@media print { #dlgAjuda { display: none; } }

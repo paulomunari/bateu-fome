@@ -51,6 +51,7 @@ for (const [l, c] of Object.entries(CAB)) {
 
   // Cabeça
   troca('<html lang="pt-BR">', `<html lang="${c.lang}">`);
+  troca('relatar/?projeto=bateu-fome&amp;lang=pt', `relatar/?projeto=bateu-fome&amp;lang=${l}`);
   troca('<meta charset="utf-8">', `<meta charset="utf-8">\n<base href="../">`);
   troca('<title>Bateu Fome | Cardápio digital grátis com pedido pelo WhatsApp</title>', `<title>${c.title}</title>`);
   const descPt = src.match(/<meta name="description" content="([^"]*)">/)[1];
