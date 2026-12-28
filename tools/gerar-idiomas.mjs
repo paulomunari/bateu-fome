@@ -7,7 +7,7 @@ const CAB = {
   en: {
     lang: 'en', loc: 'en_US', outros: ['pt_BR', 'es_LA'],
     title: 'Bateu Fome | Free digital menu with WhatsApp ordering',
-    desc: 'Create a digital menu for your snack bar, pizzeria or restaurant and get orders ready on WhatsApp. Free, with no monthly fee and no fee per order. Link and QR code to share.',
+    desc: 'Create a digital menu for your snack bar, pizzeria or restaurant and get orders ready on WhatsApp. Free, with no monthly fee and no fee per order.',
     og: 'Bateu Fome: free digital menu with WhatsApp ordering',
     alt: 'Bateu Fome dashboard with a snack bar menu on a phone',
     nome: 'Bateu Fome: digital menu with WhatsApp ordering',
@@ -18,7 +18,7 @@ const CAB = {
   es: {
     lang: 'es', loc: 'es_LA', outros: ['pt_BR', 'en_US'],
     title: 'Bateu Fome | Menú digital gratis con pedidos por WhatsApp',
-    desc: 'Crea el menú digital de tu cafetería, pizzería o restaurante y recibe los pedidos listos en WhatsApp. Gratis, sin mensualidad y sin comisión por pedido. Enlace y código QR para compartir.',
+    desc: 'Crea el menú digital de tu cafetería, pizzería o restaurante y recibe los pedidos listos en WhatsApp. Gratis, sin mensualidad y sin comisión por pedido.',
     og: 'Bateu Fome: menú digital gratis con pedidos por WhatsApp',
     alt: 'Panel de Bateu Fome con el menú de una cafetería en el celular',
     nome: 'Bateu Fome: menú digital con pedidos por WhatsApp',
